@@ -30,7 +30,7 @@ on:
 
 jobs:
   release:
-    uses: MPZ-00/workflows/.github/workflows/release.yml@main
+    uses: MPZ-00/workflows/.github/workflows/release.yml@master
     permissions:
       contents: write
 ```
